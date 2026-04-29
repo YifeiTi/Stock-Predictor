@@ -1,0 +1,83 @@
+\relax 
+\bibstyle{acl_natbib}
+\providecommand\hyper@newdestlabel[2]{}
+\providecommand\HyField@AuxAddToFields[1]{}
+\providecommand\HyField@AuxAddToCoFields[2]{}
+\citation{araci2019finbert}
+\citation{gorishniy2021revisiting}
+\citation{gemma2025}
+\citation{loughran2011liability}
+\citation{brown2020gpt3}
+\@writefile{toc}{\contentsline {section}{\numberline {1}Introduction}{1}{section.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Task definition.}{1}{section*.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Example.}{1}{section*.2}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Summary of results.}{1}{section*.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {2}Data}{1}{section.2}\protected@file@percent }
+\newlabel{sec:data}{{2}{1}{Data}{section.2}{}}
+\@writefile{toc}{\contentsline {paragraph}{Dataset.}{1}{section*.4}\protected@file@percent }
+\citation{araci2019finbert}
+\citation{devlin2019bert}
+\citation{malo2014gooddebt}
+\citation{cortes1995svm}
+\citation{chen2016xgboost}
+\citation{gorishniy2021revisiting}
+\@writefile{lot}{\contentsline {table}{\numberline {1}{\ignorespaces Feature definitions. Top block: 7 features used in baseline combination models. Full set of 11 features (top + bottom) used in multi-headline models.}}{2}{table.caption.9}\protected@file@percent }
+\providecommand*\caption@xref[2]{\@setref\relax\@undefined{#1}}
+\newlabel{tab:features}{{1}{2}{Feature definitions. Top block: 7 features used in baseline combination models. Full set of 11 features (top + bottom) used in multi-headline models}{table.caption.9}{}}
+\@writefile{toc}{\contentsline {paragraph}{Preprocessing.}{2}{section*.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Multi-headline statistics.}{2}{section*.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Train/test split.}{2}{section*.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Feature dimensions.}{2}{section*.8}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {3}Methods}{2}{section.3}\protected@file@percent }
+\newlabel{sec:methods}{{3}{2}{Methods}{section.3}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.1}FinBERT Sentiment Extraction (All Supervised Models)}{2}{subsection.3.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.2}System 1: FinBERT $\to $ LinearSVC (Baseline)}{2}{subsection.3.2}\protected@file@percent }
+\newlabel{sec:baseline}{{3.2}{2}{System 1: FinBERT $\to $ LinearSVC (Baseline)}{subsection.3.2}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.3}System 2: FinBERT + Price Features $\to $ LinearSVC / XGBoost}{2}{subsection.3.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.4}System 3: FinBERT + Price Features $\to $ Feature Tokenizer Transformer}{2}{subsection.3.4}\protected@file@percent }
+\citation{gemma2025}
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.5}System 4: Multi-Headline FinBERT $\to $ FT-Transformer}{3}{subsection.3.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.6}System 5: Multi-Headline FinBERT $\to $ LinearSVC}{3}{subsection.3.6}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {3.7}System 6: Gemma3-4B Zero-Shot (LLM System)}{3}{subsection.3.7}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {4}Results and Evaluation}{3}{section.4}\protected@file@percent }
+\newlabel{sec:results}{{4}{3}{Results and Evaluation}{section.4}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.1}Main Results}{3}{subsection.4.1}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.2}Detailed Classification Results}{3}{subsection.4.2}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {2}{\ignorespaces Main results on test set. $^\dagger $S5 suffers class collapse (predicts ``up'' for 99.6\% of test instances). S1--S3 use 699 test days; S4--S5 use 512 test days (after near-flat filter); S6 uses 515 test days.}}{3}{table.caption.10}\protected@file@percent }
+\newlabel{tab:main}{{2}{3}{Main results on test set. $^\dagger $S5 suffers class collapse (predicts ``up'' for 99.6\% of test instances). S1--S3 use 699 test days; S4--S5 use 512 test days (after near-flat filter); S6 uses 515 test days}{table.caption.10}{}}
+\@writefile{lot}{\contentsline {table}{\numberline {3}{\ignorespaces Per-class metrics for key systems. Note: in S6, label~0 = up and label~1 = down (reversed from S1--S5).}}{3}{table.caption.11}\protected@file@percent }
+\newlabel{tab:detail}{{3}{3}{Per-class metrics for key systems. Note: in S6, label~0 = up and label~1 = down (reversed from S1--S5)}{table.caption.11}{}}
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.3}Combination System Feature Importance}{3}{subsection.4.3}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.4}Error Analysis: Gemma3-4B (S6)}{3}{subsection.4.4}\protected@file@percent }
+\@writefile{lot}{\contentsline {table}{\numberline {4}{\ignorespaces Confusion matrix for Gemma3-4B (label 0=up, 1=down).}}{3}{table.caption.12}\protected@file@percent }
+\newlabel{tab:cm}{{4}{3}{Confusion matrix for Gemma3-4B (label 0=up, 1=down)}{table.caption.12}{}}
+\citation{brown2020gpt3}
+\@writefile{toc}{\contentsline {paragraph}{False Positives (FP = 101).}{4}{section*.13}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{False Negatives (FN = 34).}{4}{section*.14}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Key observation.}{4}{section*.15}\protected@file@percent }
+\@writefile{toc}{\contentsline {subsection}{\numberline {4.5}Error Analysis: System 5 (Class Collapse)}{4}{subsection.4.5}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {5}Discussion}{4}{section.5}\protected@file@percent }
+\newlabel{sec:discussion}{{5}{4}{Discussion}{section.5}{}}
+\@writefile{toc}{\contentsline {paragraph}{Why does Gemma3 dominate?}{4}{section*.16}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Why does the Transformer underperform LinearSVC?}{4}{section*.17}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Multi-headline aggregation.}{4}{section*.18}\protected@file@percent }
+\@writefile{toc}{\contentsline {section}{\numberline {6}Future Work}{4}{section.6}\protected@file@percent }
+\newlabel{sec:future}{{6}{4}{Future Work}{section.6}{}}
+\@writefile{toc}{\contentsline {paragraph}{Few-shot prompting.}{4}{section*.19}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Next-day prediction.}{4}{section*.20}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Larger LLMs.}{4}{section*.21}\protected@file@percent }
+\@writefile{toc}{\contentsline {paragraph}{Ensemble approaches.}{4}{section*.22}\protected@file@percent }
+\bibdata{custom}
+\bibcite{araci2019finbert}{{1}{2019}{{Araci}}{{}}}
+\bibcite{brown2020gpt3}{{2}{2020}{{Brown et~al.}}{{Brown, Mann, Ryder, Subbiah, Kaplan, Dhariwal et~al.}}}
+\bibcite{chen2016xgboost}{{3}{2016}{{Chen and Guestrin}}{{}}}
+\bibcite{cortes1995svm}{{4}{1995}{{Cortes and Vapnik}}{{}}}
+\bibcite{devlin2019bert}{{5}{2019}{{Devlin et~al.}}{{Devlin, Chang, Lee, and Toutanova}}}
+\bibcite{gemma2025}{{6}{2025}{{Gemma Team}}{{}}}
+\@writefile{toc}{\contentsline {paragraph}{Error-driven refinement.}{5}{section*.23}\protected@file@percent }
+\bibcite{gorishniy2021revisiting}{{7}{2021}{{Gorishniy et~al.}}{{Gorishniy, Rubachev, Khrulkov, and Babenko}}}
+\bibcite{loughran2011liability}{{8}{2011}{{Loughran and McDonald}}{{}}}
+\bibcite{malo2014gooddebt}{{9}{2014}{{Malo et~al.}}{{Malo, Sinha, Korhonen, Wallenius, and Takala}}}
+\@writefile{toc}{\contentsline {section}{\numberline {A}Gemma3-4B Prompt Template}{6}{appendix.A}\protected@file@percent }
+\newlabel{sec:prompt}{{A}{6}{Gemma3-4B Prompt Template}{appendix.A}{}}
+\gdef \@abspage@last{6}
